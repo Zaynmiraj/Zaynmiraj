@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F8FAFC"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#84CC16"/><stop offset="1" stop-color="#0B1F3A"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#84CC16" opacity="0.28"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="208" rx="18" fill="url(#bg)" stroke="#0B1F3A" stroke-opacity="0.20" stroke-width="1.5"/>
+<rect x="28" y="0" width="180" height="3" fill="url(#neon)"/>
+<rect x="820" y="14" width="166" height="60" fill="url(#dots)"/>
+<text x="40" y="42" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12" fill="#4D7C0F" letter-spacing="2">// CONTRIBUTION STREAK</text>
+<line x1="333" y1="58" x2="333" y2="168" stroke="#0B1F3A" stroke-opacity="0.14"/>
+<line x1="666" y1="58" x2="666" y2="168" stroke="#0B1F3A" stroke-opacity="0.14"/>
+<text x="166" y="118" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#0B1F3A">10,261</text>
+<text x="166" y="148" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#64748B" letter-spacing="1.6">TOTAL CONTRIBUTIONS</text>
+<circle cx="500" cy="98" r="46" fill="none" stroke="#84CC16" stroke-width="3" filter="url(#glow)"/>
+<text x="500" y="112" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#0B1F3A">73</text>
+<text x="500" y="168" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#4D7C0F" letter-spacing="1.6">DAY CURRENT STREAK</text>
+<text x="833" y="118" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#0B1F3A">73</text>
+<text x="833" y="148" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#64748B" letter-spacing="1.6">DAY LONGEST STREAK</text>
+<text x="500" y="196" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12" fill="#64748B">13 Oct - 24 Dec - as of Dec 2026</text>
+</svg>
