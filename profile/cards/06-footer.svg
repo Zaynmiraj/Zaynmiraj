@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F8FAFC"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#84CC16"/><stop offset="1" stop-color="#0B1F3A"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#84CC16" opacity="0.32"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="118" rx="18" fill="url(#bg)" stroke="#0B1F3A" stroke-opacity="0.20" stroke-width="1.5"/>
+<rect x="60" y="26" width="880" height="2.5" fill="url(#neon)" opacity="0.8"><animate attributeName="opacity" values="0.85;0.35;0.85" dur="3s" repeatCount="indefinite"/></rect>
+<text x="500" y="72" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="800" fill="#0B1F3A">Software that earns trust.</text>
+<text x="500" y="100" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" fill="#64748B">ZaYn Miraj · Founder &amp; CEO of Nimions · Dhaka, Bangladesh</text>
+</svg>

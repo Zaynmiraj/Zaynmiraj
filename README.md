@@ -2,38 +2,26 @@
 
 <img src="https://raw.githubusercontent.com/Zaynmiraj/Zaynmiraj/main/IMG_3674.PNG" width="100%" alt="ZaYn Miraj — software engineer" />
 
-# ZaYn Miraj
-
-### Senior Software Engineer &middot; Founder &amp; CEO of Nimions &middot; Full-Stack &amp; Mobile Developer &middot; AI Product Engineer
-
-I design, build, and ship web platforms, mobile applications, backend systems, and AI-powered products.
-
-**Dhaka, Bangladesh** &middot; Building privacy-first software and AI products at [Nimions](https://www.nimions.com) — *Software that earns trust.*
-
 <p>
-<a href="https://www.nimions.com"><img src="https://img.shields.io/badge/Nimions-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Nimions" /></a>
-<a href="https://zaynmiraj.com"><img src="https://img.shields.io/badge/Portfolio-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/zaynmiraj"><img src="https://img.shields.io/badge/LinkedIn-7657E8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="https://twitter.com/zayn_miraj"><img src="https://img.shields.io/badge/X-7657E8?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
-<a href="mailto:zayn.miraj@gmail.com"><img src="https://img.shields.io/badge/Email-7657E8?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+<a href="https://www.nimions.com"><img src="profile/cards/02-link-nimions.svg" width="19%" alt="Nimions — nimions.com" /></a>
+<a href="https://zaynmiraj.com"><img src="profile/cards/02-link-portfolio.svg" width="19%" alt="Portfolio — zaynmiraj.com" /></a>
+<a href="https://linkedin.com/in/zaynmiraj"><img src="profile/cards/02-link-linkedin.svg" width="19%" alt="LinkedIn — in/zaynmiraj" /></a>
+<a href="https://twitter.com/zayn_miraj"><img src="profile/cards/02-link-x.svg" width="19%" alt="X — @zayn_miraj" /></a>
+<a href="mailto:zayn.miraj@gmail.com"><img src="profile/cards/02-link-email.svg" width="19%" alt="Email — zayn.miraj@gmail.com" /></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=900&amp;color=8B7CFF&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Full-Stack+%26+Mobile+Application+Engineering;React+Native+%7C+Next.js+%7C+Node.js;SaaS+%7C+FinTech+%7C+E-commerce;AI+Agents+%7C+LLMs+%7C+Bengali+Speech+AI" alt="Engineering focus" />
-
 <p>
-<img src="https://komarev.com/ghpvc/?username=Zaynmiraj&amp;label=PROFILE%20VIEWS&amp;color=7657E8&amp;style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Zaynmiraj?label=GitHub%20Followers&amp;style=flat-square&amp;color=7657E8" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=Zaynmiraj&amp;label=PROFILE%20VIEWS&amp;color=65A30D&amp;style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Zaynmiraj?label=GitHub%20Followers&amp;style=flat-square&amp;color=65A30D&amp;labelColor=0B1F3A" alt="GitHub followers" />
 </p>
+
+<img src="profile/cards/03-about.svg" width="100%" alt="About ZaYn Miraj — Senior Software Engineer, Founder &amp; CEO of Nimions, Dhaka, Bangladesh" />
 
 </div>
 
-## 01 — About Me
-
 I'm ZaYn Miraj, a Senior Software Engineer and Full-Stack &amp; Mobile Developer with 7+ years of experience building and delivering production-ready digital products. Since May 2025 I am the founder/CEO of **[Nimions](https://www.nimions.com)**, an independent, privacy-first software and AI product company — we build and operate our own products, with no client work and no agency handoffs. Nimions is NVIDIA Inception verified.
 
-I work across the complete product lifecycle: understanding requirements, designing architecture, building responsive interfaces, developing APIs, integrating databases and third-party services, automating deployments, and publishing applications to Google Play and the Apple App Store.
-
-My experience covers SaaS platforms, FinTech, e-commerce, property management, healthcare, productivity, streaming, and AI-powered applications. I enjoy solving practical engineering problems, creating polished user experiences, and turning product ideas into maintainable software.
+I work across the complete product lifecycle: architecture, responsive interfaces, APIs, databases, third-party integrations, automated deployments, and publishing to Google Play and the Apple App Store. My experience covers SaaS platforms, FinTech, e-commerce, property management, healthcare, productivity, streaming, and AI-powered applications.
 
 **What I do**
 
@@ -44,40 +32,50 @@ My experience covers SaaS platforms, FinTech, e-commerce, property management, h
 - **Product delivery:** app-store releases, subscriptions, in-app purchases, push notifications, and CI/CD.
 - **AI engineering:** LLM integrations, AI agents, MCP, RAG, and speech-generation experimentation.
 
-## 02 — Building Now at Nimions
+## ▸ Building Now at Nimions
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<p><img src="https://assets.nimions.com/typemate-logo.png" width="32" height="32" align="center" alt="TypeMate logo" /> <strong><a href="https://www.typemateai.com">TypeMate</a></strong></p>
-<sub>FLAGSHIP &middot; AI KEYBOARD FOR IPHONE &amp; ANDROID</sub>
-<p>An AI keyboard with intelligent writing tools, live on iPhone and Android. 12 keyboard languages, with translation into 14 languages.</p>
-<p><a href="https://www.typemateai.com">Website</a> &middot; <a href="https://apps.apple.com/us/app/typemate-ai-keyboard/id6824185770">App Store</a> &middot; <a href="https://play.google.com/store/apps/details?id=com.typemate.ai">Google Play</a></p>
-</td>
-<td width="50%" valign="top">
-<p><img src="https://www.google.com/s2/favicons?domain=securefyle.com&amp;sz=64" width="32" height="32" align="center" alt="Securefyle favicon" /> <strong><a href="https://securefyle.com">Securefyle</a></strong></p>
-<sub>SUBCONTRACTOR INSURANCE &amp; COMPLIANCE TRACKING</sub>
-<p>Collects COIs (ACORD 25), W-9s, and licences; checks limits and endorsements, flags shortfalls, chases brokers, and sends expiry reminders. A browser extension fills vendor portals, and documents are protected with client-side encryption.</p>
-<p><a href="https://securefyle.com">securefyle.com</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><img src="https://www.google.com/s2/favicons?domain=penstoke.com&amp;sz=64" width="32" height="32" align="center" alt="Penstoke favicon" /> <strong><a href="https://penstoke.com">Penstoke</a></strong></p>
-<sub>B2B DEVELOPER PLATFORM</sub>
-<p>AI, storage, and push-notification gateways that run on the customer's own keys, plus product analytics — one platform for the backend services apps need.</p>
-<p><a href="https://penstoke.com">penstoke.com</a></p>
-</td>
-<td width="50%" valign="top">
-<p><img src="https://www.google.com/s2/favicons?domain=nimions.com&amp;sz=64" width="32" height="32" align="center" alt="Nimions favicon" /> <strong>More from Nimions</strong></p>
-<sub>PRODUCTS</sub>
-<p>NoteCalc Pro, Safiora VPN, HelpsNest, SportsNest, Flatly, BariJabo, Expentry, Qapture, and KonthoVoice, our open Bengali text-to-speech model.</p>
-<p><a href="https://www.nimions.com">nimions.com</a> &middot; <a href="mailto:hello@nimions.com">hello@nimions.com</a></p>
-</td>
-</tr>
-</table>
+<div align="center">
 
-## 03 — Web Applications &amp; SaaS
+<a href="https://www.typemateai.com"><img src="profile/cards/04-product-typemate.svg" width="32%" alt="TypeMate — AI keyboard for iPhone and Android" /></a>
+<a href="https://securefyle.com"><img src="profile/cards/04-product-securefyle.svg" width="32%" alt="Securefyle — subcontractor insurance and compliance tracking" /></a>
+<a href="https://penstoke.com"><img src="profile/cards/04-product-penstoke.svg" width="32%" alt="Penstoke — B2B developer platform" /></a>
+
+</div>
+
+<p align="center">
+<strong>TypeMate</strong> · <a href="https://www.typemateai.com">Website</a> · <a href="https://apps.apple.com/us/app/typemate-ai-keyboard/id6824185770">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.typemate.ai">Google Play</a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<strong>Securefyle</strong> · <a href="https://securefyle.com">securefyle.com</a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<strong>Penstoke</strong> · <a href="https://penstoke.com">penstoke.com</a>
+</p>
+
+**More from Nimions:** NoteCalc Pro, Safiora VPN, HelpsNest, SportsNest, Flatly, BariJabo, Expentry, Qapture, and KonthoVoice, our open Bengali text-to-speech model — see [nimions.com](https://www.nimions.com) or write to [hello@nimions.com](mailto:hello@nimions.com).
+
+## ▸ Toolkit
+
+<div align="center">
+<img src="profile/cards/05-stack.svg" width="100%" alt="Tech stack — Frontend and Mobile, Backend and Data, DevOps and Cloud, AI Engineering" />
+</div>
+
+## ▸ GitHub Analytics
+
+<p><sub>OPEN SOURCE &middot; CONTRIBUTIONS &middot; ENGINEERING ACTIVITY</sub></p>
+
+<div align="center">
+
+<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=FFFFFF&amp;title_color=0B1F3A&amp;icon_color=65A30D&amp;text_color=334155" alt="GitHub Statistics" /></a>
+<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0B1F3A&amp;text_color=334155" alt="Programming Languages" /></a>
+
+<a href="https://github.com/Zaynmiraj"><img width="97%" src="https://streak-stats.demolab.com?user=Zaynmiraj&amp;hide_border=true&amp;background=FFFFFF&amp;ring=84CC16&amp;fire=84CC16&amp;currStreakLabel=4D7C0F&amp;sideLabels=334155&amp;dates=64748B&amp;currStreakNum=0B1F3A&amp;sideNums=0B1F3A" alt="GitHub Contribution Streak" /></a>
+
+<p>
+<a href="https://github.com/Zaynmiraj?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-0B1F3A?style=for-the-badge&amp;logo=github&amp;logoColor=84CC16" alt="Explore repositories" /></a>
+</p>
+
+</div>
+
+## ▸ 03 · Web Applications &amp; SaaS
 
 <table width="100%">
 <tr>
@@ -102,7 +100,7 @@ My experience covers SaaS platforms, FinTech, e-commerce, property management, h
 <p><a href="https://dob.com.bd">Visit website &#8599;</a></p>
 </td>
 <td width="50%" valign="top">
-<p><img src="https://placehold.co/64x64/7657E8/FFFFFF.png?text=CEA" width="32" height="32" align="center" alt="CEA Alumni favicon" /> <strong>CEA Alumni</strong></p>
+<p><img src="https://placehold.co/64x64/0B1F3A/A3E635.png?text=CEA" width="32" height="32" align="center" alt="CEA Alumni favicon" /> <strong>CEA Alumni</strong></p>
 <sub>ALUMNI NETWORKING</sub>
 <p>Digital alumni community and networking platform.</p>
 <p><a href="https://ceaaust.com">Visit website &#8599;</a></p>
@@ -110,7 +108,7 @@ My experience covers SaaS platforms, FinTech, e-commerce, property management, h
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><img src="https://placehold.co/64x64/7657E8/FFFFFF.png?text=AKR" width="32" height="32" align="center" alt="AKR Online Shop favicon" /> <strong>AKR Online Shop</strong></p>
+<p><img src="https://placehold.co/64x64/0B1F3A/A3E635.png?text=AKR" width="32" height="32" align="center" alt="AKR Online Shop favicon" /> <strong>AKR Online Shop</strong></p>
 <sub>E-COMMERCE PLATFORM</sub>
 <p>Online retail and digital shopping experience.</p>
 <p><a href="https://akronlineshop.com">Visit website &#8599;</a></p>
@@ -143,7 +141,7 @@ Alongside the public websites above, my engineering work has included products a
 | BMHealth | Healthcare technology | Healthcare application development |
 | Dripo | Digital product | Application development and product engineering |
 
-## 04 — Mobile Applications &amp; Digital Products
+## ▸ 04 · Mobile Applications &amp; Digital Products
 
 <table width="100%">
 <tr>
@@ -208,7 +206,7 @@ Alongside the public websites above, my engineering work has included products a
 <p><a href="https://play.google.com/store/apps/details?id=com.paymentx.bic">Google Play</a></p>
 </td>
 <td width="33%" align="center" valign="top">
-<img src="https://placehold.co/152x152/7657E8/FFFFFF.png?text=IM" width="76" height="76" alt="Invoice Maker app icon" /><br />
+<img src="https://placehold.co/152x152/0B1F3A/A3E635.png?text=IM" width="76" height="76" alt="Invoice Maker app icon" /><br />
 <strong>Invoice Maker</strong><br />
 <sub>INVOICE MANAGEMENT</sub>
 <p>iOS invoice creation and management application.</p>
@@ -231,7 +229,7 @@ Alongside the public websites above, my engineering work has included products a
 </tr>
 </table>
 
-## 05 — Open Source &amp; NPM Packages
+## ▸ 05 · Open Source &amp; NPM Packages
 
 I create developer tools and reusable packages to simplify application setup and everyday engineering workflows.
 
@@ -241,8 +239,8 @@ I create developer tools and reusable packages to simplify application setup and
 <p><strong><a href="https://www.npmjs.com/package/nim-redux-cli">nim-redux-cli</a></strong></p>
 <p>Project-aware CLI for scaffolding Redux Toolkit, RTK Query, or reducer-based state management in supported JavaScript projects.</p>
 <p>
-<a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/v/nim-redux-cli?style=flat-square&amp;color=7657E8&amp;logo=npm&amp;label=version" alt="nim-redux-cli npm version" /></a>
-<a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/dm/nim-redux-cli?style=flat-square&amp;color=7657E8&amp;label=monthly%20downloads" alt="nim-redux-cli monthly downloads" /></a>
+<a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/v/nim-redux-cli?style=flat-square&amp;color=65A30D&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=version" alt="nim-redux-cli npm version" /></a>
+<a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/dm/nim-redux-cli?style=flat-square&amp;color=65A30D&amp;labelColor=0B1F3A&amp;label=monthly%20downloads" alt="nim-redux-cli monthly downloads" /></a>
 </p>
 <p><a href="https://www.npmjs.com/package/nim-redux-cli">View package &amp; installation &#8599;</a></p>
 </td>
@@ -250,8 +248,8 @@ I create developer tools and reusable packages to simplify application setup and
 <p><strong><a href="https://www.npmjs.com/package/nim-nodex-init">nim-nodex-init</a></strong></p>
 <p>CLI scaffolding tool for creating Node.js and Express application foundations.</p>
 <p>
-<a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/v/nim-nodex-init?style=flat-square&amp;color=7657E8&amp;logo=npm&amp;label=version" alt="nim-nodex-init npm version" /></a>
-<a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/dm/nim-nodex-init?style=flat-square&amp;color=7657E8&amp;label=monthly%20downloads" alt="nim-nodex-init monthly downloads" /></a>
+<a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/v/nim-nodex-init?style=flat-square&amp;color=65A30D&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=version" alt="nim-nodex-init npm version" /></a>
+<a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/dm/nim-nodex-init?style=flat-square&amp;color=65A30D&amp;labelColor=0B1F3A&amp;label=monthly%20downloads" alt="nim-nodex-init monthly downloads" /></a>
 </p>
 <p><a href="https://www.npmjs.com/package/nim-nodex-init">View package &amp; installation &#8599;</a></p>
 </td>
@@ -271,17 +269,17 @@ I create developer tools and reusable packages to simplify application setup and
 </table>
 
 <p align="center">
-<a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20NPM%20PACKAGES-7657E8?style=for-the-badge&amp;logo=npm&amp;logoColor=white" alt="Explore NPM packages" /></a>
+<a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20NPM%20PACKAGES-0B1F3A?style=for-the-badge&amp;logo=npm&amp;logoColor=84CC16" alt="Explore NPM packages" /></a>
 </p>
 
-## 06 — AI Research &amp; Machine Learning
+## ▸ 06 · AI Research &amp; Machine Learning
 
 ### KonthoVoice — Bengali Text-to-Speech
 
 <p align="center">
-<img src="https://img.shields.io/badge/PROJECT-BENGALI%20SPEECH%20AI-7657E8?style=flat-square" alt="Bengali speech AI" />
-<img src="https://img.shields.io/badge/BASE-COSYVOICE%203-8B7CFF?style=flat-square" alt="CosyVoice 3" />
-<img src="https://img.shields.io/badge/PLATFORM-HUGGING%20FACE-7657E8?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/PROJECT-BENGALI%20SPEECH%20AI-A3E635?style=flat-square&amp;labelColor=0B1F3A" alt="Bengali speech AI" />
+<img src="https://img.shields.io/badge/BASE-COSYVOICE%203-0B1F3A?style=flat-square&amp;labelColor=0B1F3A" alt="CosyVoice 3" />
+<img src="https://img.shields.io/badge/PLATFORM-HUGGING%20FACE-A3E635?style=flat-square&amp;labelColor=0B1F3A&amp;logo=huggingface&amp;logoColor=84CC16" alt="Hugging Face" />
 </p>
 
 KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimions, extending the CosyVoice 3 architecture for Bengali text-to-speech experimentation.
@@ -299,8 +297,8 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 **Model license:** CC BY-SA 4.0
 
 <p align="center">
-<a href="https://huggingface.co/zaynmiraj/konthovoice-tts"><img src="https://img.shields.io/badge/Explore%20KonthoVoice-Hugging%20Face-7657E8?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="KonthoVoice model" /></a>
-<a href="https://huggingface.co/zaynmiraj"><img src="https://img.shields.io/badge/Model%20Profile-Hugging%20Face-8B7CFF?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face profile" /></a>
+<a href="https://huggingface.co/zaynmiraj/konthovoice-tts"><img src="https://img.shields.io/badge/Explore%20KonthoVoice-Hugging%20Face-0B1F3A?style=for-the-badge&amp;logo=huggingface&amp;logoColor=84CC16" alt="KonthoVoice model" /></a>
+<a href="https://huggingface.co/zaynmiraj"><img src="https://img.shields.io/badge/Model%20Profile-Hugging%20Face-0B1F3A?style=for-the-badge&amp;logo=huggingface&amp;logoColor=84CC16" alt="Hugging Face profile" /></a>
 </p>
 
 ### Other AI interests
@@ -315,66 +313,48 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 | Machine Learning | PyTorch and model experimentation |
 | AI Applications | Intelligent web and mobile products |
 
-## 07 — Technical Expertise
+## ▸ 07 · Technical Expertise
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 <p><strong>Frontend &amp; Web Development</strong></p>
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,vue,js,ts,html,css,redux" alt="React, Next.js, Vue, JavaScript, TypeScript, HTML, CSS and Redux" /></p>
+<p><img src="https://skillicons.dev/icons?theme=light&i=react,nextjs,vue,js,ts,html,css,redux" alt="React, Next.js, Vue, JavaScript, TypeScript, HTML, CSS and Redux" /></p>
 <p>React.js &middot; Next.js &middot; Vue.js &middot; JavaScript &middot; TypeScript &middot; HTML5 &middot; CSS3 &middot; Redux &middot; Zustand</p>
 </td>
 <td width="50%" valign="top">
 <p><strong>Mobile Application Development</strong></p>
-<p><img src="https://skillicons.dev/icons?i=react,apple,firebase" alt="React Native, Apple and Firebase" /></p>
+<p><img src="https://skillicons.dev/icons?theme=light&i=react,apple,firebase" alt="React Native, Apple and Firebase" /></p>
 <p>React Native &middot; Expo &middot; Android &middot; iOS &middot; Firebase &middot; Push Notifications &middot; In-App Purchases &middot; App Store Connect &middot; Google Play Console</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <p><strong>Backend Development</strong></p>
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,bun,laravel,python,django,fastapi" alt="Node.js, Express, NestJS, Bun, Laravel, Python, Django and FastAPI" /></p>
+<p><img src="https://skillicons.dev/icons?theme=light&i=nodejs,express,nestjs,bun,laravel,python,django,fastapi" alt="Node.js, Express, NestJS, Bun, Laravel, Python, Django and FastAPI" /></p>
 <p>Node.js &middot; Bun.js &middot; Express.js &middot; NestJS &middot; Laravel &middot; Python &middot; Django &middot; FastAPI &middot; REST APIs &middot; Authentication &middot; WebSockets</p>
 </td>
 <td width="50%" valign="top">
 <p><strong>Databases &amp; ORM</strong></p>
-<p><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,prisma" alt="MongoDB, MySQL, PostgreSQL, Redis and Prisma" /></p>
+<p><img src="https://skillicons.dev/icons?theme=light&i=mongodb,mysql,postgres,redis,prisma" alt="MongoDB, MySQL, PostgreSQL, Redis and Prisma" /></p>
 <p>MongoDB &middot; MySQL &middot; PostgreSQL &middot; Redis &middot; Prisma ORM &middot; Sequelize</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <p><strong>DevOps &amp; Infrastructure</strong></p>
-<p><img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,nginx,vercel,aws" alt="Docker, GitHub Actions, Git, Linux, Nginx, Vercel and AWS" /></p>
+<p><img src="https://skillicons.dev/icons?theme=light&i=docker,githubactions,git,linux,nginx,vercel,aws" alt="Docker, GitHub Actions, Git, Linux, Nginx, Vercel and AWS" /></p>
 <p>Docker &middot; Git &middot; GitHub Actions &middot; CI/CD &middot; Linux &middot; Nginx &middot; Vercel &middot; Cloud Infrastructure &middot; WHM &middot; cPanel</p>
 </td>
 <td width="50%" valign="top">
 <p><strong>AI &amp; Emerging Technologies</strong></p>
-<p><img src="https://skillicons.dev/icons?i=python,pytorch" alt="Python and PyTorch" /></p>
+<p><img src="https://skillicons.dev/icons?theme=light&i=python,pytorch" alt="Python and PyTorch" /></p>
 <p>OpenAI API &middot; LLM Integration &middot; AI Agents &middot; Model Context Protocol (MCP) &middot; Retrieval-Augmented Generation (RAG) &middot; PyTorch &middot; Text-to-Speech &middot; Machine Learning</p>
 </td>
 </tr>
 </table>
 
-## 08 — GitHub Analytics
-
-<p><sub>OPEN SOURCE &middot; CONTRIBUTIONS &middot; ENGINEERING ACTIVITY</sub></p>
-
-<div align="center">
-
-<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;icon_color=8B7CFF&amp;text_color=D1D5DB" alt="GitHub Statistics" /></a>
-<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;text_color=D1D5DB" alt="Programming Languages" /></a>
-
-<a href="https://github.com/Zaynmiraj"><img width="97%" src="https://streak-stats.demolab.com?user=Zaynmiraj&amp;hide_border=true&amp;background=1B1533&amp;ring=8B7CFF&amp;fire=7657E8&amp;currStreakLabel=8B7CFF&amp;sideLabels=D1D5DB&amp;dates=929292&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="GitHub Contribution Streak" /></a>
-
-
-<p>
-<a href="https://github.com/Zaynmiraj?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-7657E8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories" /></a>
-</p>
-
-</div>
-
-## 09 — Currently Exploring
+## ▸ 09 · Currently Exploring
 
 - Advanced iOS development and native mobile experiences.
 - AI-powered application architecture.
@@ -385,24 +365,24 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 - Scalable SaaS and multi-tenant platforms.
 - Developer experience and open-source tooling.
 
-## 10 — Connect &amp; Follow My Work
+## ▸ 10 · Connect &amp; Follow My Work
 
 <div align="center">
 
 **LET'S CONNECT &middot; COLLABORATE &middot; BUILD SOMETHING GREAT**
 
 <p>
-<a href="https://www.nimions.com"><img src="https://img.shields.io/badge/Nimions-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Nimions" /></a>
-<a href="https://zaynmiraj.com"><img src="https://img.shields.io/badge/Website-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Personal website" /></a>
-<a href="https://linkedin.com/in/zaynmiraj"><img src="https://img.shields.io/badge/LinkedIn-Connect-7657E8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.nimions.com"><img src="https://img.shields.io/badge/Nimions-0B1F3A?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=84CC16" alt="Nimions" /></a>
+<a href="https://zaynmiraj.com"><img src="https://img.shields.io/badge/Website-0B1F3A?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=84CC16" alt="Personal website" /></a>
+<a href="https://linkedin.com/in/zaynmiraj"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1F3A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=84CC16" alt="LinkedIn" /></a>
 <br />
-<a href="https://facebook.com/fedumiraj"><img src="https://img.shields.io/badge/Facebook-Follow-7657E8?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
-<a href="https://instagram.com/zynmiraj"><img src="https://img.shields.io/badge/Instagram-Follow-7657E8?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-<a href="https://twitter.com/zayn_miraj"><img src="https://img.shields.io/badge/X-Follow-7657E8?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+<a href="https://facebook.com/fedumiraj"><img src="https://img.shields.io/badge/Facebook-Follow-0B1F3A?style=for-the-badge&amp;logo=facebook&amp;logoColor=84CC16" alt="Facebook" /></a>
+<a href="https://instagram.com/zynmiraj"><img src="https://img.shields.io/badge/Instagram-Follow-0B1F3A?style=for-the-badge&amp;logo=instagram&amp;logoColor=84CC16" alt="Instagram" /></a>
+<a href="https://twitter.com/zayn_miraj"><img src="https://img.shields.io/badge/X-Follow-0B1F3A?style=for-the-badge&amp;logo=x&amp;logoColor=84CC16" alt="X" /></a>
 <br />
-<a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/NPM-Packages-7657E8?style=for-the-badge&amp;logo=npm&amp;logoColor=white" alt="NPM" /></a>
-<a href="https://huggingface.co/zaynmiraj"><img src="https://img.shields.io/badge/Hugging%20Face-Models-7657E8?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" /></a>
-<a href="mailto:zayn.miraj@gmail.com"><img src="https://img.shields.io/badge/Email-Let%27s%20talk-7657E8?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+<a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/NPM-Packages-0B1F3A?style=for-the-badge&amp;logo=npm&amp;logoColor=84CC16" alt="NPM" /></a>
+<a href="https://huggingface.co/zaynmiraj"><img src="https://img.shields.io/badge/Hugging%20Face-Models-0B1F3A?style=for-the-badge&amp;logo=huggingface&amp;logoColor=84CC16" alt="Hugging Face" /></a>
+<a href="mailto:zayn.miraj@gmail.com"><img src="https://img.shields.io/badge/Email-Let%27s%20talk-0B1F3A?style=for-the-badge&amp;logo=gmail&amp;logoColor=84CC16" alt="Email" /></a>
 </p>
 
 **BUILDING PRODUCTS &middot; SOLVING PROBLEMS &middot; ENGINEERING THE FUTURE**
@@ -413,4 +393,8 @@ Great software is thoughtfully engineered, beautifully designed, and reliably de
 
 <sub>Software Engineer &middot; Full-Stack Developer &middot; React Native Developer &middot; Mobile App Developer &middot; Next.js Developer &middot; Node.js Developer &middot; AI Application Developer &middot; Bangladesh</sub>
 
+</div>
+
+<div align="center">
+<img src="profile/cards/06-footer.svg" width="100%" alt="Software that earns trust. — ZaYn Miraj, Nimions, Dhaka, Bangladesh" />
 </div>

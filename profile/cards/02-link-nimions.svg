@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 56" width="190" height="56" role="img"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F8FAFC"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#84CC16"/><stop offset="1" stop-color="#0B1F3A"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#84CC16" opacity="0.32"/></pattern>
+</defs>
+<rect x="1" y="1" width="188" height="54" rx="12" fill="#FFFFFF" stroke="#0B1F3A" stroke-opacity="0.20"/>
+<rect x="1" y="10" width="4" height="36" rx="2" fill="#84CC16" filter="url(#glow)"/>
+<text x="20" y="26" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#0B1F3A" letter-spacing="1.5">NIMIONS</text>
+<text x="20" y="45" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#64748B">nimions.com</text>
+<text x="168" y="30" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#84CC16">&#8250;</text>
+<rect x="20" y="51" width="150" height="2" fill="url(#neon)" opacity="0.7"/>
+</svg>
