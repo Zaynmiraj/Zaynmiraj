@@ -3,19 +3,19 @@
 <img src="https://raw.githubusercontent.com/Zaynmiraj/Zaynmiraj/main/IMG_3674.PNG" width="100%" alt="ZaYn Miraj — software engineer" />
 
 <p>
-<a href="https://www.nimions.com"><img src="profile/cards/02-link-nimions.svg" width="19%" alt="Nimions — nimions.com" /></a>
-<a href="https://zaynmiraj.com"><img src="profile/cards/02-link-portfolio.svg" width="19%" alt="Portfolio — zaynmiraj.com" /></a>
-<a href="https://linkedin.com/in/zaynmiraj"><img src="profile/cards/02-link-linkedin.svg" width="19%" alt="LinkedIn — in/zaynmiraj" /></a>
-<a href="https://twitter.com/zayn_miraj"><img src="profile/cards/02-link-x.svg" width="19%" alt="X — @zayn_miraj" /></a>
-<a href="mailto:zayn.miraj@gmail.com"><img src="profile/cards/02-link-email.svg" width="19%" alt="Email — zayn.miraj@gmail.com" /></a>
+<a href="https://www.nimions.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/02-link-nimions.svg"><img src="profile/cards/02-link-nimions.svg" width="19%" alt="Nimions — nimions.com" /></picture></a>
+<a href="https://zaynmiraj.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/02-link-portfolio.svg"><img src="profile/cards/02-link-portfolio.svg" width="19%" alt="Portfolio — zaynmiraj.com" /></picture></a>
+<a href="https://linkedin.com/in/zaynmiraj"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/02-link-linkedin.svg"><img src="profile/cards/02-link-linkedin.svg" width="19%" alt="LinkedIn — in/zaynmiraj" /></picture></a>
+<a href="https://twitter.com/zayn_miraj"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/02-link-x.svg"><img src="profile/cards/02-link-x.svg" width="19%" alt="X — @zayn_miraj" /></picture></a>
+<a href="mailto:zayn.miraj@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/02-link-email.svg"><img src="profile/cards/02-link-email.svg" width="19%" alt="Email — zayn.miraj@gmail.com" /></picture></a>
 </p>
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=Zaynmiraj&amp;label=PROFILE%20VIEWS&amp;color=84CC16&amp;labelColor=0B1F3A&amp;style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Zaynmiraj?label=GitHub%20Followers&amp;style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A" alt="GitHub followers" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Zaynmiraj&amp;label=PROFILE%20VIEWS&amp;color=A3E635&amp;labelColor=0B1F3A&amp;style=flat-square"><img src="https://komarev.com/ghpvc/?username=Zaynmiraj&amp;label=PROFILE%20VIEWS&amp;color=84CC16&amp;labelColor=0B1F3A&amp;style=flat-square" alt="Profile views" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/followers/Zaynmiraj?label=GitHub%20Followers&amp;style=flat-square&amp;color=A3E635&amp;labelColor=0B1F3A"><img src="https://img.shields.io/github/followers/Zaynmiraj?label=GitHub%20Followers&amp;style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A" alt="GitHub followers" /></picture>
 </p>
 
-<img src="profile/cards/03-about.svg" width="100%" alt="About ZaYn Miraj — Senior Software Engineer, Founder &amp; CEO of Nimions, Dhaka, Bangladesh" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/03-about.svg"><img src="profile/cards/03-about.svg" width="100%" alt="About ZaYn Miraj — Senior Software Engineer, Founder &amp; CEO of Nimions, Dhaka, Bangladesh" /></picture>
 
 </div>
 
@@ -36,9 +36,9 @@ I work across the complete product lifecycle: architecture, responsive interface
 
 <div align="center">
 
-<a href="https://www.typemateai.com"><img src="profile/cards/04-product-typemate.svg" width="32%" alt="TypeMate — AI keyboard for iPhone and Android" /></a>
-<a href="https://securefyle.com"><img src="profile/cards/04-product-securefyle.svg" width="32%" alt="Securefyle — subcontractor insurance and compliance tracking" /></a>
-<a href="https://penstoke.com"><img src="profile/cards/04-product-penstoke.svg" width="32%" alt="Penstoke — B2B developer platform" /></a>
+<a href="https://www.typemateai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/04-product-typemate.svg"><img src="profile/cards/04-product-typemate.svg" width="32%" alt="TypeMate — AI keyboard for iPhone and Android" /></picture></a>
+<a href="https://securefyle.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/04-product-securefyle.svg"><img src="profile/cards/04-product-securefyle.svg" width="32%" alt="Securefyle — subcontractor insurance and compliance tracking" /></picture></a>
+<a href="https://penstoke.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/04-product-penstoke.svg"><img src="profile/cards/04-product-penstoke.svg" width="32%" alt="Penstoke — B2B developer platform" /></picture></a>
 
 </div>
 
@@ -49,7 +49,7 @@ I work across the complete product lifecycle: architecture, responsive interface
 ## ▸ 02 · Toolkit
 
 <div align="center">
-<img src="profile/cards/05-stack.svg" width="100%" alt="Tech stack — Frontend and Mobile, Backend and Data, DevOps and Cloud, AI Engineering" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/05-stack.svg"><img src="profile/cards/05-stack.svg" width="100%" alt="Tech stack — Frontend and Mobile, Backend and Data, DevOps and Cloud, AI Engineering" /></picture>
 </div>
 
 ## ▸ 03 · GitHub Analytics
@@ -58,10 +58,10 @@ I work across the complete product lifecycle: architecture, responsive interface
 
 <div align="center">
 
-<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;card_height=200&amp;bg_color=FFFFFF&amp;title_color=0B1F3A&amp;icon_color=65A30D&amp;text_color=334155" alt="GitHub Statistics" /></a>
-<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;hide_title=true&amp;card_height=200&amp;bg_color=FFFFFF&amp;title_color=0B1F3A&amp;text_color=334155" alt="Programming Languages" /></a>
+<a href="https://github.com/Zaynmiraj"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;card_height=200&amp;bg_color=0B1F3A&amp;title_color=A3E635&amp;icon_color=A3E635&amp;text_color=E2E8F0"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;card_height=200&amp;bg_color=FFFFFF&amp;title_color=0B1F3A&amp;icon_color=65A30D&amp;text_color=334155" alt="GitHub Statistics" /></picture></a>
+<a href="https://github.com/Zaynmiraj"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;hide_title=true&amp;card_height=200&amp;bg_color=0B1F3A&amp;title_color=A3E635&amp;text_color=E2E8F0"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;hide_title=true&amp;card_height=200&amp;bg_color=FFFFFF&amp;title_color=0B1F3A&amp;text_color=334155" alt="Programming Languages" /></picture></a>
 
-<img src="profile/cards/07-streak.svg" width="97%" alt="GitHub contribution streak — 10,261 total contributions, 73-day current and longest streak, as of Dec 2026" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/07-streak.svg"><img src="profile/cards/07-streak.svg" width="97%" alt="GitHub contribution streak — 10,261 total contributions, 73-day current and longest streak, as of Dec 2026" /></picture>
 
 <p>
 <a href="https://github.com/Zaynmiraj?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-0B1F3A?style=for-the-badge&amp;logo=github&amp;logoColor=84CC16" alt="Explore repositories" /></a>
@@ -73,17 +73,17 @@ I work across the complete product lifecycle: architecture, responsive interface
 
 <div align="center">
 
-<a href="https://propertyxhub.com"><img src="profile/cards/08-web-propertyxhub.svg" width="49%" alt="PropertyXHub — property management platform" /></a>
-<a href="https://trustmcl.com"><img src="profile/cards/08-web-trustmcl.svg" width="49%" alt="TrustMCL — business and invoice management" /></a>
+<a href="https://propertyxhub.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-propertyxhub.svg"><img src="profile/cards/08-web-propertyxhub.svg" width="49%" alt="PropertyXHub — property management platform" /></picture></a>
+<a href="https://trustmcl.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-trustmcl.svg"><img src="profile/cards/08-web-trustmcl.svg" width="49%" alt="TrustMCL — business and invoice management" /></picture></a>
 
-<a href="https://dob.com.bd"><img src="profile/cards/08-web-dob-skateshop.svg" width="49%" alt="DOB Skateshop — e-commerce platform" /></a>
-<a href="https://ceaaust.com"><img src="profile/cards/08-web-cea-alumni.svg" width="49%" alt="CEA Alumni — alumni networking" /></a>
+<a href="https://dob.com.bd"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-dob-skateshop.svg"><img src="profile/cards/08-web-dob-skateshop.svg" width="49%" alt="DOB Skateshop — e-commerce platform" /></picture></a>
+<a href="https://ceaaust.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-cea-alumni.svg"><img src="profile/cards/08-web-cea-alumni.svg" width="49%" alt="CEA Alumni — alumni networking" /></picture></a>
 
-<a href="https://akronlineshop.com"><img src="profile/cards/08-web-akr-online-shop.svg" width="49%" alt="AKR Online Shop — e-commerce platform" /></a>
-<a href="https://penstoke.com"><img src="profile/cards/08-web-penstoke.svg" width="49%" alt="Penstoke — B2B developer platform" /></a>
+<a href="https://akronlineshop.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-akr-online-shop.svg"><img src="profile/cards/08-web-akr-online-shop.svg" width="49%" alt="AKR Online Shop — e-commerce platform" /></picture></a>
+<a href="https://penstoke.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-penstoke.svg"><img src="profile/cards/08-web-penstoke.svg" width="49%" alt="Penstoke — B2B developer platform" /></picture></a>
 
-<a href="https://hubbers.io"><img src="profile/cards/08-web-hubbers.svg" width="49%" alt="Hubbers — innovation ecosystem" /></a>
-<a href="https://www.nimions.com"><img src="profile/cards/08-web-nimions.svg" width="49%" alt="Nimions — software and AI product company" /></a>
+<a href="https://hubbers.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-hubbers.svg"><img src="profile/cards/08-web-hubbers.svg" width="49%" alt="Hubbers — innovation ecosystem" /></picture></a>
+<a href="https://www.nimions.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/08-web-nimions.svg"><img src="profile/cards/08-web-nimions.svg" width="49%" alt="Nimions — software and AI product company" /></picture></a>
 
 </div>
 
@@ -338,36 +338,36 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 <tr>
 <td width="50%" valign="top">
 <p><strong>Frontend &amp; Web Development</strong></p>
-<p><img src="https://skillicons.dev/icons?theme=light&i=react,nextjs,vue,js,ts,html,css,redux" alt="React, Next.js, Vue, JavaScript, TypeScript, HTML, CSS and Redux" /></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=react,nextjs,vue,js,ts,html,css,redux"><img src="https://skillicons.dev/icons?theme=light&i=react,nextjs,vue,js,ts,html,css,redux" alt="React, Next.js, Vue, JavaScript, TypeScript, HTML, CSS and Redux" /></picture></p>
 <p>React.js &middot; Next.js &middot; Vue.js &middot; JavaScript &middot; TypeScript &middot; HTML5 &middot; CSS3 &middot; Redux &middot; Zustand</p>
 </td>
 <td width="50%" valign="top">
 <p><strong>Mobile Application Development</strong></p>
-<p><img src="https://skillicons.dev/icons?theme=light&i=react,apple,firebase" alt="React Native, Apple and Firebase" /></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=react,apple,firebase"><img src="https://skillicons.dev/icons?theme=light&i=react,apple,firebase" alt="React Native, Apple and Firebase" /></picture></p>
 <p>React Native &middot; Expo &middot; Android &middot; iOS &middot; Firebase &middot; Push Notifications &middot; In-App Purchases &middot; App Store Connect &middot; Google Play Console</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <p><strong>Backend Development</strong></p>
-<p><img src="https://skillicons.dev/icons?theme=light&i=nodejs,express,nestjs,bun,laravel,python,django,fastapi" alt="Node.js, Express, NestJS, Bun, Laravel, Python, Django and FastAPI" /></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=nodejs,express,nestjs,bun,laravel,python,django,fastapi"><img src="https://skillicons.dev/icons?theme=light&i=nodejs,express,nestjs,bun,laravel,python,django,fastapi" alt="Node.js, Express, NestJS, Bun, Laravel, Python, Django and FastAPI" /></picture></p>
 <p>Node.js &middot; Bun.js &middot; Express.js &middot; NestJS &middot; Laravel &middot; Python &middot; Django &middot; FastAPI &middot; REST APIs &middot; Authentication &middot; WebSockets</p>
 </td>
 <td width="50%" valign="top">
 <p><strong>Databases &amp; ORM</strong></p>
-<p><img src="https://skillicons.dev/icons?theme=light&i=mongodb,mysql,postgres,redis,prisma" alt="MongoDB, MySQL, PostgreSQL, Redis and Prisma" /></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=mongodb,mysql,postgres,redis,prisma"><img src="https://skillicons.dev/icons?theme=light&i=mongodb,mysql,postgres,redis,prisma" alt="MongoDB, MySQL, PostgreSQL, Redis and Prisma" /></picture></p>
 <p>MongoDB &middot; MySQL &middot; PostgreSQL &middot; Redis &middot; Prisma ORM &middot; Sequelize</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <p><strong>DevOps &amp; Infrastructure</strong></p>
-<p><img src="https://skillicons.dev/icons?theme=light&i=docker,githubactions,git,linux,nginx,vercel,aws" alt="Docker, GitHub Actions, Git, Linux, Nginx, Vercel and AWS" /></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=docker,githubactions,git,linux,nginx,vercel,aws"><img src="https://skillicons.dev/icons?theme=light&i=docker,githubactions,git,linux,nginx,vercel,aws" alt="Docker, GitHub Actions, Git, Linux, Nginx, Vercel and AWS" /></picture></p>
 <p>Docker &middot; Git &middot; GitHub Actions &middot; CI/CD &middot; Linux &middot; Nginx &middot; Vercel &middot; Cloud Infrastructure &middot; WHM &middot; cPanel</p>
 </td>
 <td width="50%" valign="top">
 <p><strong>AI &amp; Emerging Technologies</strong></p>
-<p><img src="https://skillicons.dev/icons?theme=light&i=python,pytorch" alt="Python and PyTorch" /></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=python,pytorch"><img src="https://skillicons.dev/icons?theme=light&i=python,pytorch" alt="Python and PyTorch" /></picture></p>
 <p>OpenAI API &middot; LLM Integration &middot; AI Agents &middot; Model Context Protocol (MCP) &middot; Retrieval-Augmented Generation (RAG) &middot; PyTorch &middot; Text-to-Speech &middot; Machine Learning</p>
 </td>
 </tr>
@@ -415,5 +415,5 @@ Great software is thoughtfully engineered, beautifully designed, and reliably de
 </div>
 
 <div align="center">
-<img src="profile/cards/06-footer.svg" width="100%" alt="Software that earns trust. — ZaYn Miraj, Nimions, Dhaka, Bangladesh" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/06-footer.svg"><img src="profile/cards/06-footer.svg" width="100%" alt="Software that earns trust. — ZaYn Miraj, Nimions, Dhaka, Bangladesh" /></picture>
 </div>

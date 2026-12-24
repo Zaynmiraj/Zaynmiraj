@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210" role="img"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E2447"/><stop offset="1" stop-color="#0A1628"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A3E635"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#A3E635" opacity="0.32"/></pattern>
+</defs>
+<rect x="1" y="1" width="318" height="208" rx="18" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1.5"/>
+<rect x="24" y="0" width="120" height="3" fill="url(#neon)"/>
+<rect x="24" y="22" width="52" height="52" rx="13" fill="#0A1628" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="30" y="30" width="40" height="36" rx="6" fill="none" stroke="#A8B8CC" stroke-opacity="0.6"/><rect x="33" y="36" width="8" height="6" rx="1.5" fill="#FFFFFF" opacity="0.9"/><rect x="46" y="36" width="8" height="6" rx="1.5" fill="#A3E635" opacity="0.9"/><rect x="59" y="36" width="8" height="6" rx="1.5" fill="#A3E635" opacity="0.9"/><rect x="33" y="47" width="8" height="6" rx="1.5" fill="#A3E635" opacity="0.9"/><rect x="46" y="47" width="8" height="6" rx="1.5" fill="#A3E635" opacity="0.9"/><rect x="59" y="47" width="8" height="6" rx="1.5" fill="#FFFFFF" opacity="0.9"/><rect x="33" y="58" width="8" height="6" rx="1.5" fill="#A3E635" opacity="0.9"/><rect x="46" y="58" width="8" height="6" rx="1.5" fill="#FFFFFF" opacity="0.9"/><rect x="59" y="58" width="8" height="6" rx="1.5" fill="#A3E635" opacity="0.9"/>
+<circle cx="290" cy="30" r="4.5" fill="#A3E635" filter="url(#glow)"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="92" y="44" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A3E635" letter-spacing="1.6">FLAGSHIP · AI KEYBOARD</text>
+<text x="92" y="72" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" font-weight="800" fill="#FFFFFF">TypeMate</text>
+<text x="28" y="112" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#94A3B8">AI keyboard for iPhone &amp;</text><text x="28" y="132" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#94A3B8">Android — 12 keyboard</text><text x="28" y="152" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#94A3B8">languages, translation</text><text x="28" y="172" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#94A3B8">into 14.</text>
+<line x1="28" y1="186" x2="292" y2="186" stroke="#A3E635" stroke-opacity="0.25"/>
+<text x="28" y="200" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" fill="#A3E635">typemateai.com</text>
+<text x="282" y="201" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#A3E635">&#8250;</text>
+</svg>
