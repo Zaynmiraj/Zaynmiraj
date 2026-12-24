@@ -362,8 +362,8 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 
 <div align="center">
 
-<a href="https://github.com/Zaynmiraj"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;icon_color=8B7CFF&amp;text_color=D1D5DB" alt="GitHub Statistics" /></a>
-<a href="https://github.com/Zaynmiraj"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;text_color=D1D5DB" alt="Programming Languages" /></a>
+<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;icon_color=8B7CFF&amp;text_color=D1D5DB" alt="GitHub Statistics" /></a>
+<a href="https://github.com/Zaynmiraj"><img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;text_color=D1D5DB" alt="Programming Languages" /></a>
 
 <a href="https://github.com/Zaynmiraj"><img width="97%" src="https://streak-stats.demolab.com?user=Zaynmiraj&amp;hide_border=true&amp;background=1B1533&amp;ring=8B7CFF&amp;fire=7657E8&amp;currStreakLabel=8B7CFF&amp;sideLabels=D1D5DB&amp;dates=929292&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="GitHub Contribution Streak" /></a>
 
@@ -395,10 +395,11 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 <a href="https://www.nimions.com"><img src="https://img.shields.io/badge/Nimions-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Nimions" /></a>
 <a href="https://zaynmiraj.com"><img src="https://img.shields.io/badge/Website-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Personal website" /></a>
 <a href="https://linkedin.com/in/zaynmiraj"><img src="https://img.shields.io/badge/LinkedIn-Connect-7657E8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="https://facebook.com/fedumiraj"><img src="https://img.shields.io/badge/Facebook-Follow-7657E8?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
 <br />
+<a href="https://facebook.com/fedumiraj"><img src="https://img.shields.io/badge/Facebook-Follow-7657E8?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
 <a href="https://instagram.com/zynmiraj"><img src="https://img.shields.io/badge/Instagram-Follow-7657E8?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
 <a href="https://twitter.com/zayn_miraj"><img src="https://img.shields.io/badge/X-Follow-7657E8?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+<br />
 <a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/NPM-Packages-7657E8?style=for-the-badge&amp;logo=npm&amp;logoColor=white" alt="NPM" /></a>
 <a href="https://huggingface.co/zaynmiraj"><img src="https://img.shields.io/badge/Hugging%20Face-Models-7657E8?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" /></a>
 <a href="mailto:zayn.miraj@gmail.com"><img src="https://img.shields.io/badge/Email-Let%27s%20talk-7657E8?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
