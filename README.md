@@ -42,13 +42,7 @@ I work across the complete product lifecycle: architecture, responsive interface
 
 </div>
 
-<table width="100%">
-<tr>
-<td width="34%" align="center" valign="middle"><a href="https://www.typemateai.com">Website</a> &middot; <a href="https://apps.apple.com/us/app/typemate-ai-keyboard/id6824185770">iOS</a> &middot; <a href="https://play.google.com/store/apps/details?id=com.typemate.ai">Play</a></td>
-<td width="33%" align="center" valign="middle"><a href="https://securefyle.com">securefyle.com</a></td>
-<td width="33%" align="center" valign="middle"><a href="https://penstoke.com">penstoke.com</a></td>
-</tr>
-</table>
+<p align="center"><strong>TypeMate:</strong> <a href="https://www.typemateai.com">Website</a> &middot; <a href="https://apps.apple.com/us/app/typemate-ai-keyboard/id6824185770">iOS</a> &middot; <a href="https://play.google.com/store/apps/details?id=com.typemate.ai">Play</a> &nbsp;|&nbsp; <strong>Securefyle:</strong> <a href="https://securefyle.com">securefyle.com</a> &nbsp;|&nbsp; <strong>Penstoke:</strong> <a href="https://penstoke.com">penstoke.com</a></p>
 
 <p align="center"><strong>More from Nimions:</strong> NoteCalc Pro, Safiora VPN, HelpsNest, SportsNest, Flatly, BariJabo, Expentry, Qapture, and KonthoVoice, our open Bengali text-to-speech model — see <a href="https://www.nimions.com">nimions.com</a> or write to <a href="mailto:hello@nimions.com">hello@nimions.com</a>.</p>
 
@@ -98,11 +92,30 @@ I work across the complete product lifecycle: architecture, responsive interface
 Alongside the public websites above, my engineering work has included products and platforms across streaming, healthcare, and payment technology:
 
 <table width="100%">
-<tr><th width="22%" align="left">Project</th><th width="28%" align="left">Area</th><th width="50%" align="left">Engineering focus</th></tr>
-<tr><td width="22%" valign="top"><strong>Everyreels</strong></td><td valign="top">OTT &amp; video streaming</td><td valign="top">Mobile product development, backend APIs, content and subscription workflows</td></tr>
-<tr><td width="22%" valign="top"><strong>PaymentX</strong></td><td valign="top">FinTech &amp; payments</td><td valign="top">Payment integrations and mobile payment experiences</td></tr>
-<tr><td width="22%" valign="top"><strong>BMHealth</strong></td><td valign="top">Healthcare technology</td><td valign="top">Healthcare application development</td></tr>
-<tr><td width="22%" valign="top"><strong>Dripo</strong></td><td valign="top">Digital product</td><td valign="top">Application development and product engineering</td></tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong>Everyreels</strong></p>
+<p><sub>OTT &AMP; VIDEO STREAMING</sub></p>
+<p>Mobile product development, backend APIs, content and subscription workflows</p>
+</td>
+<td width="50%" valign="top">
+<p><strong>PaymentX</strong></p>
+<p><sub>FINTECH &AMP; PAYMENTS</sub></p>
+<p>Payment integrations and mobile payment experiences</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong>BMHealth</strong></p>
+<p><sub>HEALTHCARE TECHNOLOGY</sub></p>
+<p>Healthcare application development</p>
+</td>
+<td width="50%" valign="top">
+<p><strong>Dripo</strong></p>
+<p><sub>DIGITAL PRODUCT</sub></p>
+<p>Application development and product engineering</p>
+</td>
+</tr>
 </table>
 
 ## ▸ 05 · Mobile Applications &amp; Digital Products
@@ -223,15 +236,54 @@ I create developer tools and reusable packages to simplify application setup and
 </table>
 
 <table width="100%">
-<tr><th width="30%" align="left">Package</th><th width="45%" align="left">What it does</th><th width="25%" align="left">Version</th></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/nim-glass">nim-glass</a></td><td>Glassmorphism components for React Native</td><td valign="middle"><a href="https://www.npmjs.com/package/nim-glass"><img src="https://img.shields.io/npm/v/nim-glass?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-glass version" /></a></td></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/nim-ci-cd">nim-ci-cd</a></td><td>CI/CD automation utilities</td><td valign="middle"><a href="https://www.npmjs.com/package/nim-ci-cd"><img src="https://img.shields.io/npm/v/nim-ci-cd?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-ci-cd version" /></a></td></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/nim-theme">nim-theme</a></td><td>Reusable theming utilities</td><td valign="middle"><a href="https://www.npmjs.com/package/nim-theme"><img src="https://img.shields.io/npm/v/nim-theme?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-theme version" /></a></td></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/nim-react-dropdown">nim-react-dropdown</a></td><td>Dropdown components</td><td valign="middle"><a href="https://www.npmjs.com/package/nim-react-dropdown"><img src="https://img.shields.io/npm/v/nim-react-dropdown?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-react-dropdown version" /></a></td></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/nim-react-toastify">nim-react-toastify</a></td><td>Toast notification utilities</td><td valign="middle"><a href="https://www.npmjs.com/package/nim-react-toastify"><img src="https://img.shields.io/npm/v/nim-react-toastify?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-react-toastify version" /></a></td></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/nim-git-cli">nim-git-cli</a></td><td>Git workflow utilities</td><td valign="middle"><a href="https://www.npmjs.com/package/nim-git-cli"><img src="https://img.shields.io/npm/v/nim-git-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-git-cli version" /></a></td></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/datetime-fcs">datetime-fcs</a></td><td>Date and time utilities</td><td valign="middle"><a href="https://www.npmjs.com/package/datetime-fcs"><img src="https://img.shields.io/npm/v/datetime-fcs?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="datetime-fcs version" /></a></td></tr>
-<tr><td width="30%" valign="middle"><a href="https://www.npmjs.com/package/nimion-editor">nimion-editor</a></td><td>Editor components</td><td valign="middle"><a href="https://www.npmjs.com/package/nimion-editor"><img src="https://img.shields.io/npm/v/nimion-editor?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nimion-editor version" /></a></td></tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/nim-glass">nim-glass</a></strong></p>
+<p>Glassmorphism components for React Native</p>
+<p><a href="https://www.npmjs.com/package/nim-glass"><img src="https://img.shields.io/npm/v/nim-glass?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-glass version" /></a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/nim-ci-cd">nim-ci-cd</a></strong></p>
+<p>CI/CD automation utilities</p>
+<p><a href="https://www.npmjs.com/package/nim-ci-cd"><img src="https://img.shields.io/npm/v/nim-ci-cd?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-ci-cd version" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/nim-theme">nim-theme</a></strong></p>
+<p>Reusable theming utilities</p>
+<p><a href="https://www.npmjs.com/package/nim-theme"><img src="https://img.shields.io/npm/v/nim-theme?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-theme version" /></a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/nim-react-dropdown">nim-react-dropdown</a></strong></p>
+<p>Dropdown components</p>
+<p><a href="https://www.npmjs.com/package/nim-react-dropdown"><img src="https://img.shields.io/npm/v/nim-react-dropdown?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-react-dropdown version" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/nim-react-toastify">nim-react-toastify</a></strong></p>
+<p>Toast notification utilities</p>
+<p><a href="https://www.npmjs.com/package/nim-react-toastify"><img src="https://img.shields.io/npm/v/nim-react-toastify?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-react-toastify version" /></a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/nim-git-cli">nim-git-cli</a></strong></p>
+<p>Git workflow utilities</p>
+<p><a href="https://www.npmjs.com/package/nim-git-cli"><img src="https://img.shields.io/npm/v/nim-git-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-git-cli version" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/datetime-fcs">datetime-fcs</a></strong></p>
+<p>Date and time utilities</p>
+<p><a href="https://www.npmjs.com/package/datetime-fcs"><img src="https://img.shields.io/npm/v/datetime-fcs?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="datetime-fcs version" /></a></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://www.npmjs.com/package/nimion-editor">nimion-editor</a></strong></p>
+<p>Editor components</p>
+<p><a href="https://www.npmjs.com/package/nimion-editor"><img src="https://img.shields.io/npm/v/nimion-editor?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nimion-editor version" /></a></p>
+</td>
+</tr>
 </table>
 
 <p align="center">
