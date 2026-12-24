@@ -120,171 +120,59 @@ Alongside the public websites above, my engineering work has included products a
 
 ## ▸ 05 · Mobile Applications &amp; Digital Products
 
-<table width="100%">
-<tr>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/z4i8msoqJ0VzdrM8NsAgv-Dv-81z8XsCQ4W7LH84MY6Gp3NR5wL7SVLug8v-zVYJQDrfabQAQofBM41mtTlaQg=w240-h480" width="76" height="76" alt="TypeMate AI app icon" /><br />
-<strong>TypeMate AI</strong><br />
-<sub>AI KEYBOARD</sub>
-<p>Multilingual AI keyboard with an integrated AI assistant and intelligent writing tools.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.typemate.ai">Play</a> &middot; <a href="https://apps.apple.com/us/app/typemate-ai-keyboard/id6824185770">App Store</a> &middot; <a href="https://www.typemateai.com">Website</a></p>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/_OggRy4wcYiHqCK2siJ82FbIvcTpqsQgLm9qqJO0mtYwAKlCxco-c4aV_De3cq-YPxBgqv13C1roPj2X01dLDg=w240-h480" width="76" height="76" alt="NoteCalc Pro app icon" /><br />
-<strong>NoteCalc Pro</strong><br />
-<sub>SMART NOTES &amp; CALCULATOR</sub>
-<p>Smart notes with a built-in calculator for everyday productivity, lists, and quick maths.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.zaynmiraj.calmaster">Play</a> &middot; <a href="https://apps.apple.com/app/notecalc-pro-al-smart-notes/id6828314694">App Store</a></p>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/po4nV9nEYcTgED9XS-UqlkQkX9UhrVH_pPdE1_Wp29mG-3v_PslX-13xjK_NzsepdWe8-WYrU-KNzwuBdohumuM=w240-h480" width="76" height="76" alt="Safiora VPN app icon" /><br />
-<strong>Safiora VPN</strong><br />
-<sub>PRIVACY &amp; SECURITY</sub>
-<p>Fast, private VPN application built around modern WireGuard technology for secure browsing.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.safiora.vpn">Play Store</a></p>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/g14ksCh1iZdDrFx8qbd56202UhQ3E3durL4bT8qoeL1F1B5fTZSJKfXD0lD6e4oSrqdq85fpBjhuc6u4rXymmNo=w240-h480" width="76" height="76" alt="SportsNest app icon" /><br />
-<strong>SportsNest</strong><br />
-<sub>LIVE TV &amp; SPORTS</sub>
-<p>Live TV channels and sports streaming together in one simple, fast mobile application.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.sportsnest.app">Play Store</a></p>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/jLXmdY9lnlPVP8gPW_8eBLbVnN1Vnvh3VPXgOeECP0hitowkHgvG_hzR4WFxqxQoQHiNs17XSJ_veQ8Nj7T2=w240-h480" width="76" height="76" alt="AI Utility Hub app icon" /><br />
-<strong>AI Utility Hub</strong><br />
-<sub>AI PRODUCTIVITY</sub>
-<p>AI-powered productivity tools and everyday utilities together in one smart application.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.nimions.utilityhub">Play Store</a></p>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/TlWWdhf-D-341-7AJmqmI0URc5Kq4onviuRyAuyYh9bNmnWM-d6sQkzDJf4vGmBO8FHHMcM0BQzLynILY9JT=w240-h480" width="76" height="76" alt="HelpsNest app icon" /><br />
-<strong>HelpsNest</strong><br />
-<sub>HEALTHCARE &amp; COMMUNITY</sub>
-<p>Blood donation, doctor and hospital information, and emergency resources.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.helpsnest.community">Play Store</a></p>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/XkxHnbofBsE2W8HFGvzaR73p4W2LP9UJqxwyvXwlFjfnIhgj8CVNn4RiTgqwrWSZoMRseh_cbkhm7OK8SSCFKCo=w240-h480" width="76" height="76" alt="PayX Hub app icon" /><br />
-<strong>PayX Hub</strong><br />
-<sub>TAP-TO-PAY &middot; FINTECH</sub>
-<p>Mobile tap-to-pay application for fast, secure, and simple in-person card payments.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.saithy.paymentxhub">Play Store</a></p>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/DuSNDZRdMxYgu8NlIc0LRZJVMRrJdAOq3DR2GXsUPl3O85jvkivtM74-CURsbJsfFwg=w240-h480" width="76" height="76" alt="PayX BIC app icon" /><br />
-<strong>PayX BIC</strong><br />
-<sub>FINTECH &middot; WHITE-LABEL</sub>
-<p>White-label mobile payment application built for partner brands and their merchants.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.paymentx.bic">Play Store</a></p>
-</td>
-<td width="33%" align="center" valign="top">
-<img src="https://placehold.co/152x152/0B1F3A/A3E635.png?text=IM" width="76" height="76" alt="Invoice Maker app icon" /><br />
-<strong>Invoice Maker</strong><br />
-<sub>INVOICE MANAGEMENT</sub>
-<p>Invoice creation, sending, tracking, and management application for iOS users.</p>
-<p><a href="https://apps.apple.com/om/app/best-invoice/id6736941437">App Store</a></p>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/Nim8MA4JWbXSSP3764kaJt0AZ5tQM6MZHvw4yN6lwq70cRYnEYKsJ7aatVzLHc7J_PeHB_7c6sstlNHaLN76=w240-h480" width="76" height="76" alt="Flatly app icon" /><br />
-<strong>Flatly</strong><br />
-<sub>SHARED LIVING</sub>
-<p>Shared-living application for flatmates: bills, chores, shopping, and expenses.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.myflatly.flatly">Play Store</a></p>
-</td>
-<td width="66%" colspan="2" align="center" valign="top">
-<img src="https://placehold.co/152x152/0B1F3A/A3E635.png?text=%2B" width="76" height="76" alt="More digital products icon" /><br />
-<strong>More digital products</strong><br />
-<sub>CLIENT &amp; WHITE-LABEL APPS</sub>
-<p>I have also contributed to additional client applications and white-label mobile products across different industries.</p>
-<p><a href="https://zaynmiraj.com">Explore my portfolio</a> for more selected work.</p>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://www.typemateai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-typemate.svg"><img src="profile/cards/09-mobile-typemate.svg" width="32%" alt="TypeMate AI — AI keyboard" /></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.zaynmiraj.calmaster"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-notecalc.svg"><img src="profile/cards/09-mobile-notecalc.svg" width="32%" alt="NoteCalc Pro — smart notes and calculator" /></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.safiora.vpn"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-safiora.svg"><img src="profile/cards/09-mobile-safiora.svg" width="32%" alt="Safiora VPN — privacy and security" /></picture></a>
+
+<a href="https://play.google.com/store/apps/details?id=com.sportsnest.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-sportsnest.svg"><img src="profile/cards/09-mobile-sportsnest.svg" width="32%" alt="SportsNest — live TV and sports" /></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.nimions.utilityhub"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-ai-utility-hub.svg"><img src="profile/cards/09-mobile-ai-utility-hub.svg" width="32%" alt="AI Utility Hub — AI productivity" /></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.helpsnest.community"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-helpsnest.svg"><img src="profile/cards/09-mobile-helpsnest.svg" width="32%" alt="HelpsNest — healthcare and community" /></picture></a>
+
+<a href="https://play.google.com/store/apps/details?id=com.saithy.paymentxhub"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-payx-hub.svg"><img src="profile/cards/09-mobile-payx-hub.svg" width="32%" alt="PayX Hub — tap-to-pay fintech" /></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.paymentx.bic"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-payx-bic.svg"><img src="profile/cards/09-mobile-payx-bic.svg" width="32%" alt="PayX BIC — white-label fintech" /></picture></a>
+<a href="https://apps.apple.com/om/app/best-invoice/id6736941437"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-invoice-maker.svg"><img src="profile/cards/09-mobile-invoice-maker.svg" width="32%" alt="Invoice Maker — invoice management" /></picture></a>
+
+<a href="https://play.google.com/store/apps/details?id=com.myflatly.flatly"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-flatly.svg"><img src="profile/cards/09-mobile-flatly.svg" width="32%" alt="Flatly — shared living" /></picture></a>
+<a href="https://zaynmiraj.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/09-mobile-more.svg"><img src="profile/cards/09-mobile-more.svg" width="32%" alt="More digital products — client and white-label apps" /></picture></a>
+
+</div>
+
+<p align="center"><strong>TypeMate AI:</strong> <a href="https://play.google.com/store/apps/details?id=com.typemate.ai">Google Play</a> &middot; <a href="https://apps.apple.com/us/app/typemate-ai-keyboard/id6824185770">App Store</a> &middot; <a href="https://www.typemateai.com">Website</a> &nbsp;|&nbsp; <strong>NoteCalc Pro:</strong> <a href="https://play.google.com/store/apps/details?id=com.zaynmiraj.calmaster">Google Play</a> &middot; <a href="https://apps.apple.com/app/notecalc-pro-al-smart-notes/id6828314694">App Store</a></p>
 
 ## ▸ 06 · Open Source &amp; NPM Packages
 
 I create developer tools and reusable packages to simplify application setup and everyday engineering workflows.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-redux-cli">nim-redux-cli</a></strong></p>
-<p>Project-aware CLI for scaffolding Redux Toolkit, RTK Query, or reducer-based state management in supported JavaScript projects.</p>
-<p>
-<a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/v/nim-redux-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=version" alt="nim-redux-cli npm version" /></a>
-<a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/dm/nim-redux-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=monthly%20downloads" alt="nim-redux-cli monthly downloads" /></a>
-</p>
-<p><a href="https://www.npmjs.com/package/nim-redux-cli">View package &amp; installation &#8599;</a></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-nodex-init">nim-nodex-init</a></strong></p>
-<p>CLI scaffolding tool for creating Node.js and Express application foundations with auth, database, and a clean project structure.</p>
-<p>
-<a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/v/nim-nodex-init?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=version" alt="nim-nodex-init npm version" /></a>
-<a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/dm/nim-nodex-init?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=monthly%20downloads" alt="nim-nodex-init monthly downloads" /></a>
-</p>
-<p><a href="https://www.npmjs.com/package/nim-nodex-init">View package &amp; installation &#8599;</a></p>
-</td>
-</tr>
-</table>
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-glass">nim-glass</a></strong></p>
-<p>Glassmorphism components for React Native</p>
-<p><a href="https://www.npmjs.com/package/nim-glass"><img src="https://img.shields.io/npm/v/nim-glass?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-glass version" /></a></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-ci-cd">nim-ci-cd</a></strong></p>
-<p>CI/CD automation utilities</p>
-<p><a href="https://www.npmjs.com/package/nim-ci-cd"><img src="https://img.shields.io/npm/v/nim-ci-cd?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-ci-cd version" /></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-theme">nim-theme</a></strong></p>
-<p>Reusable theming utilities</p>
-<p><a href="https://www.npmjs.com/package/nim-theme"><img src="https://img.shields.io/npm/v/nim-theme?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-theme version" /></a></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-react-dropdown">nim-react-dropdown</a></strong></p>
-<p>Dropdown components</p>
-<p><a href="https://www.npmjs.com/package/nim-react-dropdown"><img src="https://img.shields.io/npm/v/nim-react-dropdown?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-react-dropdown version" /></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-react-toastify">nim-react-toastify</a></strong></p>
-<p>Toast notification utilities</p>
-<p><a href="https://www.npmjs.com/package/nim-react-toastify"><img src="https://img.shields.io/npm/v/nim-react-toastify?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-react-toastify version" /></a></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nim-git-cli">nim-git-cli</a></strong></p>
-<p>Git workflow utilities</p>
-<p><a href="https://www.npmjs.com/package/nim-git-cli"><img src="https://img.shields.io/npm/v/nim-git-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nim-git-cli version" /></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/datetime-fcs">datetime-fcs</a></strong></p>
-<p>Date and time utilities</p>
-<p><a href="https://www.npmjs.com/package/datetime-fcs"><img src="https://img.shields.io/npm/v/datetime-fcs?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="datetime-fcs version" /></a></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://www.npmjs.com/package/nimion-editor">nimion-editor</a></strong></p>
-<p>Editor components</p>
-<p><a href="https://www.npmjs.com/package/nimion-editor"><img src="https://img.shields.io/npm/v/nimion-editor?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;label=npm" alt="nimion-editor version" /></a></p>
-</td>
-</tr>
-</table>
+<a href="https://www.npmjs.com/package/nim-redux-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-redux-cli.svg"><img src="profile/cards/10-npm-nim-redux-cli.svg" width="49%" alt="nim-redux-cli — Redux scaffolding CLI" /></picture></a>
+<a href="https://www.npmjs.com/package/nim-nodex-init"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-nodex-init.svg"><img src="profile/cards/10-npm-nim-nodex-init.svg" width="49%" alt="nim-nodex-init — Node.js scaffolding CLI" /></picture></a>
+
+<p align="center"><a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/v/nim-redux-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=version" alt="nim-redux-cli version" /></a> <a href="https://www.npmjs.com/package/nim-redux-cli"><img src="https://img.shields.io/npm/dm/nim-redux-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=monthly%20downloads" alt="nim-redux-cli monthly%20downloads" /></a> <a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/v/nim-nodex-init?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=version" alt="nim-nodex-init version" /></a> <a href="https://www.npmjs.com/package/nim-nodex-init"><img src="https://img.shields.io/npm/dm/nim-nodex-init?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=monthly%20downloads" alt="nim-nodex-init monthly%20downloads" /></a></p>
+
+<a href="https://www.npmjs.com/package/nim-glass"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-glass.svg"><img src="profile/cards/10-npm-nim-glass.svg" width="49%" alt="nim-glass — npm package" /></picture></a>
+<a href="https://www.npmjs.com/package/nim-ci-cd"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-ci-cd.svg"><img src="profile/cards/10-npm-nim-ci-cd.svg" width="49%" alt="nim-ci-cd — npm package" /></picture></a>
+
+<p align="center"><a href="https://www.npmjs.com/package/nim-glass"><img src="https://img.shields.io/npm/v/nim-glass?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="nim-glass npm" /></a> <a href="https://www.npmjs.com/package/nim-ci-cd"><img src="https://img.shields.io/npm/v/nim-ci-cd?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="nim-ci-cd npm" /></a></p>
+
+<a href="https://www.npmjs.com/package/nim-theme"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-theme.svg"><img src="profile/cards/10-npm-nim-theme.svg" width="49%" alt="nim-theme — npm package" /></picture></a>
+<a href="https://www.npmjs.com/package/nim-react-dropdown"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-react-dropdown.svg"><img src="profile/cards/10-npm-nim-react-dropdown.svg" width="49%" alt="nim-react-dropdown — npm package" /></picture></a>
+
+<p align="center"><a href="https://www.npmjs.com/package/nim-theme"><img src="https://img.shields.io/npm/v/nim-theme?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="nim-theme npm" /></a> <a href="https://www.npmjs.com/package/nim-react-dropdown"><img src="https://img.shields.io/npm/v/nim-react-dropdown?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="nim-react-dropdown npm" /></a></p>
+
+<a href="https://www.npmjs.com/package/nim-react-toastify"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-react-toastify.svg"><img src="profile/cards/10-npm-nim-react-toastify.svg" width="49%" alt="nim-react-toastify — npm package" /></picture></a>
+<a href="https://www.npmjs.com/package/nim-git-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nim-git-cli.svg"><img src="profile/cards/10-npm-nim-git-cli.svg" width="49%" alt="nim-git-cli — npm package" /></picture></a>
+
+<p align="center"><a href="https://www.npmjs.com/package/nim-react-toastify"><img src="https://img.shields.io/npm/v/nim-react-toastify?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="nim-react-toastify npm" /></a> <a href="https://www.npmjs.com/package/nim-git-cli"><img src="https://img.shields.io/npm/v/nim-git-cli?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="nim-git-cli npm" /></a></p>
+
+<a href="https://www.npmjs.com/package/datetime-fcs"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-datetime-fcs.svg"><img src="profile/cards/10-npm-datetime-fcs.svg" width="49%" alt="datetime-fcs — npm package" /></picture></a>
+<a href="https://www.npmjs.com/package/nimion-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/10-npm-nimion-editor.svg"><img src="profile/cards/10-npm-nimion-editor.svg" width="49%" alt="nimion-editor — npm package" /></picture></a>
+
+<p align="center"><a href="https://www.npmjs.com/package/datetime-fcs"><img src="https://img.shields.io/npm/v/datetime-fcs?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="datetime-fcs npm" /></a> <a href="https://www.npmjs.com/package/nimion-editor"><img src="https://img.shields.io/npm/v/nimion-editor?style=flat-square&amp;color=84CC16&amp;labelColor=0B1F3A&amp;logo=npm&amp;label=npm" alt="nimion-editor npm" /></a></p>
+
+</div>
 
 <p align="center">
 <a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20NPM%20PACKAGES-0B1F3A?style=for-the-badge&amp;logo=npm&amp;logoColor=84CC16" alt="Explore NPM packages" /></a>
@@ -292,7 +180,11 @@ I create developer tools and reusable packages to simplify application setup and
 
 ## ▸ 07 · AI Research &amp; Machine Learning
 
-### KonthoVoice — Bengali Text-to-Speech
+<div align="center">
+
+<a href="https://huggingface.co/zaynmiraj/konthovoice-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-konthovoice.svg"><img src="profile/cards/11-ai-konthovoice.svg" width="100%" alt="KonthoVoice — open 0.5B Bengali text-to-speech model" /></picture></a>
+
+</div>
 
 <p align="center">
 <img src="https://img.shields.io/badge/PROJECT-BENGALI%20SPEECH%20AI-A3E635?style=flat-square&amp;labelColor=0B1F3A" alt="Bengali speech AI" />
@@ -321,16 +213,19 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 
 ### Other AI interests
 
-<table width="100%">
-<tr><th width="30%" align="left">Area</th><th width="70%" align="left">Technologies &amp; focus</th></tr>
-<tr><td valign="top"><strong>LLM Engineering</strong></td><td valign="top">OpenAI API and LLM integrations</td></tr>
-<tr><td valign="top"><strong>AI Agents</strong></td><td valign="top">Tool calling, agent workflows, and automation</td></tr>
-<tr><td valign="top"><strong>MCP</strong></td><td valign="top">Model Context Protocol and integrations</td></tr>
-<tr><td valign="top"><strong>RAG</strong></td><td valign="top">Retrieval-Augmented Generation</td></tr>
-<tr><td valign="top"><strong>Speech AI</strong></td><td valign="top">Text-to-Speech and speech synthesis</td></tr>
-<tr><td valign="top"><strong>Machine Learning</strong></td><td valign="top">PyTorch and model experimentation</td></tr>
-<tr><td valign="top"><strong>AI Applications</strong></td><td valign="top">Intelligent web and mobile products</td></tr>
-</table>
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-llm-engineering.svg"><img src="profile/cards/11-ai-llm-engineering.svg" width="32%" alt="LLM Engineering" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-ai-agents.svg"><img src="profile/cards/11-ai-ai-agents.svg" width="32%" alt="AI Agents" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-mcp.svg"><img src="profile/cards/11-ai-mcp.svg" width="32%" alt="MCP" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-rag.svg"><img src="profile/cards/11-ai-rag.svg" width="32%" alt="RAG" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-speech-ai.svg"><img src="profile/cards/11-ai-speech-ai.svg" width="32%" alt="Speech AI" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-machine-learning.svg"><img src="profile/cards/11-ai-machine-learning.svg" width="32%" alt="Machine Learning" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/11-ai-ai-applications.svg"><img src="profile/cards/11-ai-ai-applications.svg" width="32%" alt="AI Applications" /></picture>
+
+</div>
 
 ## ▸ 08 · Technical Expertise
 
