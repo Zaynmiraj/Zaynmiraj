@@ -102,7 +102,7 @@ My experience covers SaaS platforms, FinTech, e-commerce, property management, h
 <p><a href="https://dob.com.bd">Visit website &#8599;</a></p>
 </td>
 <td width="50%" valign="top">
-<p><img src="https://www.google.com/s2/favicons?domain=ceaaust.com&amp;sz=64" width="32" height="32" align="center" alt="CEA Alumni favicon" /> <strong>CEA Alumni</strong></p>
+<p><img src="https://placehold.co/64x64/7657E8/FFFFFF.png?text=CEA" width="32" height="32" align="center" alt="CEA Alumni favicon" /> <strong>CEA Alumni</strong></p>
 <sub>ALUMNI NETWORKING</sub>
 <p>Digital alumni community and networking platform.</p>
 <p><a href="https://ceaaust.com">Visit website &#8599;</a></p>
@@ -110,7 +110,7 @@ My experience covers SaaS platforms, FinTech, e-commerce, property management, h
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><img src="https://www.google.com/s2/favicons?domain=akronlineshop.com&amp;sz=64" width="32" height="32" align="center" alt="AKR Online Shop favicon" /> <strong>AKR Online Shop</strong></p>
+<p><img src="https://placehold.co/64x64/7657E8/FFFFFF.png?text=AKR" width="32" height="32" align="center" alt="AKR Online Shop favicon" /> <strong>AKR Online Shop</strong></p>
 <sub>E-COMMERCE PLATFORM</sub>
 <p>Online retail and digital shopping experience.</p>
 <p><a href="https://akronlineshop.com">Visit website &#8599;</a></p>
@@ -123,17 +123,11 @@ My experience covers SaaS platforms, FinTech, e-commerce, property management, h
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" colspan="2" valign="top">
 <p><img src="https://www.google.com/s2/favicons?domain=hubbers.io&amp;sz=64" width="32" height="32" align="center" alt="Hubbers favicon" /> <strong>Hubbers</strong></p>
 <sub>INNOVATION ECOSYSTEM</sub>
 <p>An innovation and product-development ecosystem.</p>
 <p><a href="https://hubbers.io">Visit website &#8599;</a></p>
-</td>
-<td width="50%" valign="top">
-<p><img src="https://www.google.com/s2/favicons?domain=acusolo.net&amp;sz=64" width="32" height="32" align="center" alt="AcuSolo favicon" /> <strong>AcuSolo</strong></p>
-<sub>HEALTH &amp; WELLNESS</sub>
-<p>Connected wellness and guided acupressure experience.</p>
-<p><a href="https://acusolo.net">Visit website &#8599;</a></p>
 </td>
 </tr>
 </table>
@@ -214,6 +208,7 @@ Alongside the public websites above, my engineering work has included products a
 <p><a href="https://play.google.com/store/apps/details?id=com.paymentx.bic">Google Play</a></p>
 </td>
 <td width="33%" align="center" valign="top">
+<img src="https://placehold.co/152x152/7657E8/FFFFFF.png?text=IM" width="76" height="76" alt="Invoice Maker app icon" /><br />
 <strong>Invoice Maker</strong><br />
 <sub>INVOICE MANAGEMENT</sub>
 <p>iOS invoice creation and management application.</p>
@@ -228,14 +223,7 @@ Alongside the public websites above, my engineering work has included products a
 <p>Mobile application for shared living.</p>
 <p><a href="https://play.google.com/store/apps/details?id=com.myflatly.flatly">Google Play</a></p>
 </td>
-<td width="33%" align="center" valign="top">
-<img src="https://play-lh.googleusercontent.com/_KpC1qQd4l20mh45y4nGEfK9juNNZhdv7gAPQSwls-ETvu1zgGl5bfsf1oqTVqg51mnTFBRDrN66z9m-d2KRvQ=w480-h960-rw" width="76" height="76" alt="Acusolo app icon" /><br />
-<strong>Acusolo</strong><br />
-<sub>PERSONAL WELLNESS</sub>
-<p>Acusolo - Your Personal Wellness Companion.</p>
-<p><a href="https://acusolo.net">Website</a></p>
-</td>
-<td width="33%" align="center" valign="middle">
+<td width="66%" colspan="2" align="center" valign="middle">
 <strong>More digital products</strong>
 <p>I have also contributed to additional client applications and white-label mobile products across different industries.</p>
 <p><a href="https://zaynmiraj.com">Explore my portfolio</a> for more selected work.</p>
@@ -270,16 +258,17 @@ I create developer tools and reusable packages to simplify application setup and
 </tr>
 </table>
 
-| Package | What it does |
-| --- | --- |
-| [nim-glass](https://www.npmjs.com/package/nim-glass) | Glassmorphism components for React Native |
-| [nim-ci-cd](https://www.npmjs.com/package/nim-ci-cd) | CI/CD automation utilities |
-| [nim-theme](https://www.npmjs.com/package/nim-theme) | Reusable theming utilities |
-| [nim-react-dropdown](https://www.npmjs.com/package/nim-react-dropdown) | Dropdown components |
-| [nim-react-toastify](https://www.npmjs.com/package/nim-react-toastify) | Toast notification utilities |
-| [nim-git-cli](https://www.npmjs.com/package/nim-git-cli) | Git workflow utilities |
-| [datetime-fcs](https://www.npmjs.com/package/datetime-fcs) | Date and time utilities |
-| [nimion-editor](https://www.npmjs.com/package/nimion-editor) | Editor components |
+<table width="100%">
+<tr><th align="left">Package</th><th align="left">What it does</th></tr>
+<tr><td><a href="https://www.npmjs.com/package/nim-glass">nim-glass</a></td><td>Glassmorphism components for React Native</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/nim-ci-cd">nim-ci-cd</a></td><td>CI/CD automation utilities</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/nim-theme">nim-theme</a></td><td>Reusable theming utilities</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/nim-react-dropdown">nim-react-dropdown</a></td><td>Dropdown components</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/nim-react-toastify">nim-react-toastify</a></td><td>Toast notification utilities</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/nim-git-cli">nim-git-cli</a></td><td>Git workflow utilities</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/datetime-fcs">datetime-fcs</a></td><td>Date and time utilities</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/nimion-editor">nimion-editor</a></td><td>Editor components</td></tr>
+</table>
 
 <p align="center">
 <a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20NPM%20PACKAGES-7657E8?style=for-the-badge&amp;logo=npm&amp;logoColor=white" alt="Explore NPM packages" /></a>
@@ -337,7 +326,7 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 </td>
 <td width="50%" valign="top">
 <p><strong>Mobile Application Development</strong></p>
-<p><img src="https://skillicons.dev/icons?i=react,android,apple,firebase" alt="React Native, Android, Apple and Firebase" /></p>
+<p><img src="https://skillicons.dev/icons?i=react,apple,firebase" alt="React Native, Apple and Firebase" /></p>
 <p>React Native &middot; Expo &middot; Android &middot; iOS &middot; Firebase &middot; Push Notifications &middot; In-App Purchases &middot; App Store Connect &middot; Google Play Console</p>
 </td>
 </tr>
@@ -373,12 +362,11 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 
 <div align="center">
 
-<a href="https://github.com/Zaynmiraj"><img height="140" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;icon_color=8B7CFF&amp;text_color=D1D5DB" alt="GitHub Statistics" /></a>
-<a href="https://github.com/Zaynmiraj"><img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;text_color=D1D5DB" alt="Programming Languages" /></a>
+<a href="https://github.com/Zaynmiraj"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Zaynmiraj&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;icon_color=8B7CFF&amp;text_color=D1D5DB" alt="GitHub Statistics" /></a>
+<a href="https://github.com/Zaynmiraj"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaynmiraj&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=1B1533&amp;title_color=8B7CFF&amp;text_color=D1D5DB" alt="Programming Languages" /></a>
 
-<a href="https://github.com/Zaynmiraj"><img width="48%" src="https://streak-stats.demolab.com?user=Zaynmiraj&amp;hide_border=true&amp;background=1B1533&amp;ring=8B7CFF&amp;fire=7657E8&amp;currStreakLabel=8B7CFF&amp;sideLabels=D1D5DB&amp;dates=929292&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="GitHub Contribution Streak" /></a>
+<a href="https://github.com/Zaynmiraj"><img width="97%" src="https://streak-stats.demolab.com?user=Zaynmiraj&amp;hide_border=true&amp;background=1B1533&amp;ring=8B7CFF&amp;fire=7657E8&amp;currStreakLabel=8B7CFF&amp;sideLabels=D1D5DB&amp;dates=929292&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="GitHub Contribution Streak" /></a>
 
-<a href="https://github.com/Zaynmiraj"><img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zaynmiraj&amp;bg_color=1B1533&amp;color=D1D5DB&amp;line=8B7CFF&amp;point=FFFFFF&amp;area=true&amp;area_color=7657E8&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub Contribution Graph" /></a>
 
 <p>
 <a href="https://github.com/Zaynmiraj?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-7657E8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories" /></a>
@@ -404,12 +392,11 @@ KonthoVoice is an open 0.5B Bengali speech-synthesis model developed under Nimio
 **LET'S CONNECT &middot; COLLABORATE &middot; BUILD SOMETHING GREAT**
 
 <p>
-<a href="https://www.nimions.com"><img src="https://img.shields.io/badge/Nimions-hello@nimions.com-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Nimions" /></a>
-<a href="https://zaynmiraj.com"><img src="https://img.shields.io/badge/Website-zaynmiraj.com-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Personal website" /></a>
+<a href="https://www.nimions.com"><img src="https://img.shields.io/badge/Nimions-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Nimions" /></a>
+<a href="https://zaynmiraj.com"><img src="https://img.shields.io/badge/Website-7657E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Personal website" /></a>
 <a href="https://linkedin.com/in/zaynmiraj"><img src="https://img.shields.io/badge/LinkedIn-Connect-7657E8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 <a href="https://facebook.com/fedumiraj"><img src="https://img.shields.io/badge/Facebook-Follow-7657E8?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
-</p>
-<p>
+<br />
 <a href="https://instagram.com/zynmiraj"><img src="https://img.shields.io/badge/Instagram-Follow-7657E8?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
 <a href="https://twitter.com/zayn_miraj"><img src="https://img.shields.io/badge/X-Follow-7657E8?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
 <a href="https://www.npmjs.com/~zaynmiraj"><img src="https://img.shields.io/badge/NPM-Packages-7657E8?style=for-the-badge&amp;logo=npm&amp;logoColor=white" alt="NPM" /></a>
